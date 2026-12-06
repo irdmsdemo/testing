@@ -1,0 +1,662 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- DATA SIMULASI untuk prototipe I-RDMS. Semua nama, koordinat, dan nilai rekaan.
+     Contoh sederhana memakai nama elemen IRIX; BELUM divalidasi terhadap XSD resmi. -->
+<irix:Report version="1.0" xmlns:irix="http://www.iaea.org/2012/IRIX/Format"
+    xmlns:meas="http://www.iaea.org/2012/IRIX/Format/Measurements"
+    xmlns:loc="http://www.iaea.org/2012/IRIX/Format/Locations">
+  <meas:Measurements>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-28T00:00:00Z</meas:StartTime><meas:EndTime>2026-01-28T01:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.1619e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.1353e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.9849e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-28T01:00:00Z</meas:StartTime><meas:EndTime>2026-01-28T02:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.3278e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.1378e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.6323e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-28T02:00:00Z</meas:StartTime><meas:EndTime>2026-01-28T03:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.2477e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.1409e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.5515e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-28T03:00:00Z</meas:StartTime><meas:EndTime>2026-01-28T04:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.8586e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.1062e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.1519e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-28T04:00:00Z</meas:StartTime><meas:EndTime>2026-01-28T05:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.3922e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.1581e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.3113e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-28T05:00:00Z</meas:StartTime><meas:EndTime>2026-01-28T06:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.4131e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.1630e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.3718e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-28T06:00:00Z</meas:StartTime><meas:EndTime>2026-01-28T07:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.9231e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.1217e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">7.5763e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-28T07:00:00Z</meas:StartTime><meas:EndTime>2026-01-28T08:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.3916e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.1005e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">7.3653e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-28T08:00:00Z</meas:StartTime><meas:EndTime>2026-01-28T09:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.4718e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0622e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">7.2350e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-28T09:00:00Z</meas:StartTime><meas:EndTime>2026-01-28T10:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.5954e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0625e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">7.8116e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-28T10:00:00Z</meas:StartTime><meas:EndTime>2026-01-28T11:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.5153e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0637e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">7.5025e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-28T11:00:00Z</meas:StartTime><meas:EndTime>2026-01-28T12:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.4853e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0362e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">7.3309e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-28T12:00:00Z</meas:StartTime><meas:EndTime>2026-01-28T13:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.5981e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0692e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">7.8266e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-28T13:00:00Z</meas:StartTime><meas:EndTime>2026-01-28T14:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.2110e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0081e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">7.4214e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-28T14:00:00Z</meas:StartTime><meas:EndTime>2026-01-28T15:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">8.7312e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">9.8568e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">7.9654e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-28T15:00:00Z</meas:StartTime><meas:EndTime>2026-01-28T16:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">8.6961e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0491e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">7.8000e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-28T16:00:00Z</meas:StartTime><meas:EndTime>2026-01-28T17:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.0468e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0545e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">7.6439e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-28T17:00:00Z</meas:StartTime><meas:EndTime>2026-01-28T18:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">8.3882e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0684e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.1760e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-28T18:00:00Z</meas:StartTime><meas:EndTime>2026-01-28T19:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">8.9843e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0394e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.0081e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-28T19:00:00Z</meas:StartTime><meas:EndTime>2026-01-28T20:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">8.7240e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0840e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.2982e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-28T20:00:00Z</meas:StartTime><meas:EndTime>2026-01-28T21:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">8.3501e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0638e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.9603e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-28T21:00:00Z</meas:StartTime><meas:EndTime>2026-01-28T22:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">8.9822e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0622e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.4594e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-28T22:00:00Z</meas:StartTime><meas:EndTime>2026-01-28T23:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">8.5808e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0723e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.9349e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-28T23:00:00Z</meas:StartTime><meas:EndTime>2026-01-29T00:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">8.7869e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.1251e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.6496e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-29T00:00:00Z</meas:StartTime><meas:EndTime>2026-01-29T01:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">8.9525e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.1490e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.3504e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-29T01:00:00Z</meas:StartTime><meas:EndTime>2026-01-29T02:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.4703e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.1065e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.4990e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-29T02:00:00Z</meas:StartTime><meas:EndTime>2026-01-29T03:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.2703e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.1215e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.8244e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-29T03:00:00Z</meas:StartTime><meas:EndTime>2026-01-29T04:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.8670e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.1230e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.6171e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-29T04:00:00Z</meas:StartTime><meas:EndTime>2026-01-29T05:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.4882e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.1249e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.4401e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-29T05:00:00Z</meas:StartTime><meas:EndTime>2026-01-29T06:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.8930e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0924e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.3915e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-29T06:00:00Z</meas:StartTime><meas:EndTime>2026-01-29T07:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.5706e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0931e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.0685e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-29T07:00:00Z</meas:StartTime><meas:EndTime>2026-01-29T08:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.6427e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0820e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">7.3763e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-29T08:00:00Z</meas:StartTime><meas:EndTime>2026-01-29T09:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.3917e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0894e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">7.4054e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-29T09:00:00Z</meas:StartTime><meas:EndTime>2026-01-29T10:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.7053e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0570e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">7.5002e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-29T10:00:00Z</meas:StartTime><meas:EndTime>2026-01-29T11:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.8673e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0512e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">7.5623e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-29T11:00:00Z</meas:StartTime><meas:EndTime>2026-01-29T12:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.6485e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0142e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">7.2317e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-29T12:00:00Z</meas:StartTime><meas:EndTime>2026-01-29T13:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.5267e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0549e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">7.3540e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-29T13:00:00Z</meas:StartTime><meas:EndTime>2026-01-29T14:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">8.7965e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0420e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">7.9900e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-29T14:00:00Z</meas:StartTime><meas:EndTime>2026-01-29T15:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">8.6573e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0561e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.0581e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-29T15:00:00Z</meas:StartTime><meas:EndTime>2026-01-29T16:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">8.8586e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0151e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">7.5738e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-29T16:00:00Z</meas:StartTime><meas:EndTime>2026-01-29T17:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">8.3113e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0637e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">7.8342e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-29T17:00:00Z</meas:StartTime><meas:EndTime>2026-01-29T18:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">8.7841e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0162e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.4589e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-29T18:00:00Z</meas:StartTime><meas:EndTime>2026-01-29T19:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">8.6772e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0311e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.0900e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-29T19:00:00Z</meas:StartTime><meas:EndTime>2026-01-29T20:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">8.7967e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0273e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.2651e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-29T20:00:00Z</meas:StartTime><meas:EndTime>2026-01-29T21:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">8.7279e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.1054e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.6805e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-29T21:00:00Z</meas:StartTime><meas:EndTime>2026-01-29T22:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">8.5999e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.1262e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.4255e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-29T22:00:00Z</meas:StartTime><meas:EndTime>2026-01-29T23:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">8.5133e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0891e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.6539e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-29T23:00:00Z</meas:StartTime><meas:EndTime>2026-01-30T00:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">8.6931e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0945e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.5866e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-30T00:00:00Z</meas:StartTime><meas:EndTime>2026-01-30T01:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.2577e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.1010e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.5353e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-30T01:00:00Z</meas:StartTime><meas:EndTime>2026-01-30T02:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.6680e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.1756e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.6879e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-30T02:00:00Z</meas:StartTime><meas:EndTime>2026-01-30T03:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.6530e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.1467e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.1599e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-30T03:00:00Z</meas:StartTime><meas:EndTime>2026-01-30T04:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.2523e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.1001e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.6374e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-30T04:00:00Z</meas:StartTime><meas:EndTime>2026-01-30T05:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.8804e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.1703e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">7.7736e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-30T05:00:00Z</meas:StartTime><meas:EndTime>2026-01-30T06:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.8885e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.1230e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.1844e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-30T06:00:00Z</meas:StartTime><meas:EndTime>2026-01-30T07:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.6551e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.1524e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">7.5105e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-30T07:00:00Z</meas:StartTime><meas:EndTime>2026-01-30T08:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.8164e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.1172e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.0378e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-30T08:00:00Z</meas:StartTime><meas:EndTime>2026-01-30T09:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.9093e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0991e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">7.8456e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-30T09:00:00Z</meas:StartTime><meas:EndTime>2026-01-30T10:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.9563e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0554e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">7.6858e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-30T10:00:00Z</meas:StartTime><meas:EndTime>2026-01-30T11:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.8207e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0822e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">7.4364e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-30T11:00:00Z</meas:StartTime><meas:EndTime>2026-01-30T12:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.5877e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0687e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">7.5666e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-30T12:00:00Z</meas:StartTime><meas:EndTime>2026-01-30T13:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.3000e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0201e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">7.6206e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-30T13:00:00Z</meas:StartTime><meas:EndTime>2026-01-30T14:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.1318e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">9.8926e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">7.7492e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-30T14:00:00Z</meas:StartTime><meas:EndTime>2026-01-30T15:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.2947e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0505e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">7.9349e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-30T15:00:00Z</meas:StartTime><meas:EndTime>2026-01-30T16:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">8.6865e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0402e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">7.9555e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-30T16:00:00Z</meas:StartTime><meas:EndTime>2026-01-30T17:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">8.6328e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0538e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">7.7105e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-30T17:00:00Z</meas:StartTime><meas:EndTime>2026-01-30T18:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">8.8206e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">9.9800e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.2810e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-30T18:00:00Z</meas:StartTime><meas:EndTime>2026-01-30T19:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">8.5848e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0260e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.5084e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-30T19:00:00Z</meas:StartTime><meas:EndTime>2026-01-30T20:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">8.6182e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0709e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.8188e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-30T20:00:00Z</meas:StartTime><meas:EndTime>2026-01-30T21:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">8.4850e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0381e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.4299e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-30T21:00:00Z</meas:StartTime><meas:EndTime>2026-01-30T22:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">8.9182e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.0690e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.3980e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-30T22:00:00Z</meas:StartTime><meas:EndTime>2026-01-30T23:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.2246e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.1203e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.6509e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+    <meas:DoseRate>
+      <meas:DoseRateType>Gamma</meas:DoseRateType>
+      <meas:MeasuringPeriod><meas:StartTime>2026-01-30T23:00:00Z</meas:StartTime><meas:EndTime>2026-01-31T00:00:00Z</meas:EndTime></meas:MeasuringPeriod>
+      <meas:Measurements>
+        <meas:Measurement><loc:Location ref="SARA2110"/><meas:Value Unit="Sv/h">9.3581e-08</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2111"/><meas:Value Unit="Sv/h">1.1065e-07</meas:Value></meas:Measurement>
+        <meas:Measurement><loc:Location ref="SARA2112"/><meas:Value Unit="Sv/h">8.8243e-08</meas:Value></meas:Measurement>
+      </meas:Measurements>
+    </meas:DoseRate>
+  </meas:Measurements>
+  <loc:Locations>
+    <loc:Location id="SARA2110"><loc:Name>Stasiun IRIX Simulasi 1</loc:Name><loc:GeographicCoordinates><loc:Latitude>-6.35</loc:Latitude><loc:Longitude>106.9</loc:Longitude></loc:GeographicCoordinates></loc:Location>
+    <loc:Location id="SARA2111"><loc:Name>Stasiun IRIX Simulasi 2</loc:Name><loc:GeographicCoordinates><loc:Latitude>3.58</loc:Latitude><loc:Longitude>98.67</loc:Longitude></loc:GeographicCoordinates></loc:Location>
+    <loc:Location id="SARA2112"><loc:Name>Stasiun IRIX Simulasi 3</loc:Name><loc:GeographicCoordinates><loc:Latitude>-2.9</loc:Latitude><loc:Longitude>115.4</loc:Longitude></loc:GeographicCoordinates></loc:Location>
+  </loc:Locations>
+</irix:Report>
