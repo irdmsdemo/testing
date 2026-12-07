@@ -176,11 +176,12 @@
 
   // ---------- ekspor ----------
   function downloadCsv(name, rows) {
-    const text = '﻿DATA SIMULASI - BUKAN DATA OPERASIONAL\n' +
-      rows.map(r => r.map(c => `"${String(c).replace(/"/g, '""')}"`).join(';')).join('\n');
+    const I = window.I18N, en = !!I && I.lang === 'en', tt = v => I ? I.t(String(v)) : String(v);
+    const text = '\uFEFF' + tt('DATA SIMULASI - BUKAN DATA OPERASIONAL') + '\n' +
+      rows.map(r => r.map(c => `"${tt(c).replace(/"/g, '""')}"`).join(en ? ',' : ';')).join('\n');
     const a = document.createElement('a');
     a.href = URL.createObjectURL(new Blob([text], { type: 'text/csv' }));
-    a.download = 'SIMULASI_' + name + '.csv';
+    a.download = (en ? 'SIMULATION_' : 'SIMULASI_') + name + '.csv';
     a.click();
     URL.revokeObjectURL(a.href);
   }

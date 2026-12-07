@@ -31,15 +31,16 @@ window.RDMS_IMPOR = function (app) {
   }).catch(() => { throw new Error('File contoh tidak bisa dimuat. Buka prototipe lewat http://localhost:8082.'); });
 
   const csv = (name, rows) => {
+    const I = window.I18N, en = !!I && I.lang === 'en', tt = v => I ? I.t(String(v)) : String(v);
     // cegah teks dari file dianggap rumus oleh Excel
     const cell = c => {
-      const t = String(c), safe = /^[=+\-@\t\r]/.test(t) && !/^-?\d+([.,]\d+)?$/.test(t) ? "'" + t : t;
+      const t = tt(c), safe = /^[=+\-@\t\r]/.test(t) && !/^-?\d+([.,]\d+)?$/.test(t) ? "'" + t : t;
       return `"${safe.replace(/"/g, '""')}"`;
     };
-    const text = '﻿DATA IMPOR - BELUM DIVALIDASI\n' + rows.map(r => r.map(cell).join(';')).join('\n');
+    const text = '\uFEFF' + tt('DATA IMPOR - BELUM DIVALIDASI') + '\n' + rows.map(r => r.map(cell).join(en ? ',' : ';')).join('\n');
     const a = document.createElement('a');
     a.href = URL.createObjectURL(new Blob([text], { type: 'text/csv' }));
-    a.download = 'IMPOR_' + name.replace(/[^\w.-]+/g, '_') + '.csv';
+    a.download = (en ? 'IMPORT_' : 'IMPOR_') + name.replace(/[^\w.-]+/g, '_') + '.csv';
     a.click();
     URL.revokeObjectURL(a.href);
   };

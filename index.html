@@ -452,6 +452,17 @@
     .hero h1 { margin-bottom:2vh; } .mapbox { max-width:640px; }
   }
   /* hormati pengaturan "kurangi animasi" di Windows */
+  /* Pemilih bahasa ID | EN (diisi oleh i18n.js) */
+  .langsel { display:inline-flex; margin-left:auto; flex:none; border:1px solid #c9ced6; border-radius:8px; overflow:hidden; background:#fff; }
+  .langsel button { border:0; border-radius:0; background:transparent; color:var(--muted); font:inherit; font-size:12px; font-weight:700; letter-spacing:.05em; min-width:42px; min-height:34px; padding:0 10px; cursor:pointer; }
+  .langsel button + button { border-left:1px solid #c9ced6; }
+  .langsel button.on { background:var(--navy); color:#fff; }
+  .langsel button:focus-visible { outline:2px solid var(--blue); outline-offset:-3px; }
+  .login .langsel { position:absolute; top:14px; right:16px; z-index:5; margin-left:0; background:rgba(255,255,255,.1); border-color:rgba(255,255,255,.45); }
+  .login .langsel button { color:#fff; }
+  .login .langsel button + button { border-left-color:rgba(255,255,255,.45); }
+  .login .langsel button.on { background:var(--lg-accent); color:#10243e; }
+  @media print { .langsel { display:none; } }
   @media (prefers-reduced-motion:reduce) { *, *::before, *::after { animation:none !important; transition:none !important; } }
   @media print { main { background:#fff; } #view > * { animation:none; } .tile, section { box-shadow:none; } }
 </style>
@@ -509,6 +520,7 @@
 </div>
 <div id="tip"></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="i18n.js"></script>
 <script src="data-simulasi.js"></script>
 <script src="spektrum.js"></script>
 <script src="impor-baca.js"></script>
