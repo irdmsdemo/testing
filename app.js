@@ -825,6 +825,16 @@
       const card = (id, title, note) =>
         `<section class="chartcard"><h2>${title}</h2><div class="donut" id="${id}"></div><p class="muted">${note}</p></section>`;
 
+      const top5 = [...active].sort((a, b) => last(b)[1] - last(a)[1]).slice(0, 5);
+      const top5Html = () => {
+        const max = Math.max(...top5.map(s => last(s)[1]), 0) || 1;
+        const bars = top5.map(s => `<div class="hb"><a href="#data/${s.id}">${s.id}</a>
+            <div class="hbtrack"><span class="hbfill" style="width:${(last(s)[1] / max * 100).toFixed(1)}%"></span><b>${num(last(s)[1])}</b></div></div>`).join('');
+        return `<div class="top5">
+          <div class="hbars" role="img" aria-label="Diagram batang horizontal 5 laju dosis tertinggi terkini">${bars || '<p class="muted">Tidak ada data.</p>'}</div>
+          ${table(['Peringkat', 'Detector', 'Wilayah', 'Nilai'], top5.map((s, i) =>
+            [String(i + 1), `<a href="#data/${s.id}">${s.id}</a>`, s.region, num(last(s)[1])]))}</div>`;
+      };
       view.innerHTML = `
         <div class="times"><span>Pengukuran terakhir: <b>${fmtTime(Math.max(...all.map(s => last(s)[0])))}</b></span>
           <span>Sinkronisasi terakhir: <b>${fmtTime(D.syncTime)}</b></span></div>
@@ -849,10 +859,8 @@
             ${row('Database', state('good', '● Terhubung'), 'contoh tampilan')}
           </ul></section>
         </div>
-        <section><h2>5 laju dosis tertinggi terkini (${D.unit})</h2>${table(['Detector', 'Wilayah', 'Nilai'],
-          [...active].sort((a, b) => last(b)[1] - last(a)[1]).slice(0, 5)
-            .map(s => [`<a href="#data/${s.id}">${s.id}</a>`, s.region, num(last(s)[1])]))}
-          <p class="muted">Hanya detector aktif. Urutan nilai, bukan tingkat bahaya.</p></section>
+        <section><h2>5 laju dosis tertinggi terkini (${D.unit})</h2>${top5Html()}
+          <p class="muted">Hanya detector aktif. Urutan nilai, bukan tingkat bahaya. Skala batang dimulai dari 0.</p></section>
         <p class="muted">Batas status, kelengkapan, dan baterai di halaman ini hanya contoh, belum ketentuan resmi.</p>`;
 
       const part = (label, kind, icon, test) => ({ label, color: COLOR[kind], icon, items: pick(test) });
