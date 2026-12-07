@@ -1095,6 +1095,22 @@
     else { if (map) { map.remove(); map = null; } hideTip(); $('pass').value = ''; $('user').focus(); }
   }
 
+  // dialog konfirmasi sebelum logout
+  let lastHash = '#ringkasan';
+  function confirmLogout() {
+    const trigger = document.querySelector('a[href="#keluar"], [data-key="keluar"]');
+    const dlg = openModal('Konfirmasi logout', trigger);
+    const root = dlg.body.closest('.modal');
+    root.classList.add('cmodal');
+    dlg.body.closest('.dialog').classList.add('confirm');
+    dlg.body.innerHTML = `<p class="confirmtext">Anda yakin ingin logout?</p>
+      <p class="muted">Anda perlu login lagi untuk membuka aplikasi.</p>
+      <div class="actions confirmact"><button type="button" id="lgno">Batal</button><button type="button" id="lgyes" class="danger">Ya, logout</button></div>`;
+    dlg.body.querySelector('#lgno').onclick = () => dlg.close();
+    dlg.body.querySelector('#lgyes').onclick = () => { dlg.close(false); logout(); };
+    dlg.body.querySelector('#lgno').focus();
+  }
+
   function logout() {
     user = null;
     store('sessionStorage', 'rdmsUser', null);
@@ -1147,7 +1163,13 @@
   function route() {
     if (!user) return;
     const [key, param, param2] = location.hash.slice(1).split('/');
-    if (key === 'keluar') { logout(); return; }
+    if (key === 'keluar') {
+      // kembalikan alamat ke halaman sebelumnya, lalu minta konfirmasi
+      history.replaceState(null, '', location.pathname + location.search + (lastHash || '#ringkasan'));
+      confirmLogout();
+      return;
+    }
+    lastHash = location.hash || '#ringkasan';
     // alamat lama tetap berfungsi
     if (key === 'histori' || key === 'analitik') { location.replace(param ? '#data/' + param : '#data'); return; }
     const k = pages[key] ? key : 'ringkasan';
